@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://businesswalaravindraprajapat-del.github.io/wealthai-3d/sitemap.xml

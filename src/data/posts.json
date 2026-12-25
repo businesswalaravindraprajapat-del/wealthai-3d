@@ -1,0 +1,275 @@
+[
+  {
+    "slug": "compound-interest-sip-crorepati-3d",
+    "category": "investing",
+    "modelType": "compound",
+    "modelConfig": { "primaryColor": "#10b981", "accentColor": "#f59e0b" },
+    "publishedAt": "2026-12-25",
+    "readMinutes": 6,
+    "titleEn": "Compound Interest & SIP: How ₹10,000/Month Builds a 3D Crore Mountain",
+    "titleHi": "कंपाउंडिंग और SIP: ₹10,000 महीना कैसे करोड़पति पहाड़ बनाता है?",
+    "subtitleEn": "Slide your monthly SIP, return %, and years to watch profits dwarf your invested cash visually in 3D.",
+    "subtitleHi": "अपनी मासिक SIP, रिटर्न % और समय बदलकर 3D में देखिए कि कैसे मुनाफ़ा आपके निवेश से कई गुना बड़ा हो जाता है।",
+    "excerptEn": "Understand India's #1 wealth-building formula with live INR math inside an interactive 3D compounding tower.",
+    "excerptHi": "इंटरैक्टिव 3D टावर और लाइव ₹ गणित के साथ भारत के सबसे ताकतवर वेल्थ फ़ॉर्मूले को आसान भाषा में समझें।",
+    "analogyEn": "Saving linearly is like stacking one brick every day. Compounding is like planting a mango tree: early years look slow underground, then suddenly every branch drops hundreds of fresh mangoes that grow more trees!",
+    "analogyHi": "साधारण बचत रोज़ एक ईंट रखने जैसी है। कंपाउंडिंग आम का पेड़ लगाने जैसी है — शुरू में बढ़त धीमी दिखती है, फिर हर साल ब्याज पर ब्याज लगकर कमाई तेज़ी से पहाड़ बन जाती है!",
+    "sections": [
+      {
+        "headingEn": "1. Blue Base vs Glowing Gold Peak",
+        "headingHi": "1. नीला आधार बनाम सुनहरी चोटी",
+        "bodyEn": "In the 3D chart above, the blue base shows the actual money leaving your bank account each month. The emerald and gold sections stacked on top are pure compounding profits — earned automatically by letting previous returns generate fresh returns.",
+        "bodyHi": "ऊपर 3D चार्ट में नीला हिस्सा वह असली पैसा है जो आप जमा करते हैं। इसके ऊपर का हरा और सुनहरा हिस्सा केवल कंपाउंडिंग का मुनाफ़ा है — जो पिछले मुनाफ़े से अपने आप बनता है।"
+      },
+      {
+        "headingEn": "2. Why Years 15–30 Feel Like Magic",
+        "headingHi": "2. आखिरी 10 सालों में जादू क्यों दिखता है?",
+        "bodyEn": "At 12% assumed annual return, ₹10,000/month becomes ~₹9.8 Lakh in 7 years — neat, not shocking. Click 'Cycle Horizon' to jump to 30 years: your ₹36 Lakh invested turns into over ₹3.0+ Crore! Time is the secret multiplier.",
+        "bodyHi": "12% वार्षिक अनुमानित रिटर्न पर ₹10,000/महीना 7 साल में ~₹9.8 लाख होता है। लेकिन 'अवधि बदलें' दबाकर 30 साल करें — आपका ₹36 लाख निवेश ₹3.0 करोड़ से पार निकल सकता है!"
+      }
+    ],
+    "steps": [
+      { "titleEn": "Try ₹15,000 Monthly SIP", "titleHi": "₹15,000 SIP आज़माएँ", "descEn": "Raise your monthly contribution slider and watch the mountain surge.", "descHi": "मासिक SIP बढ़ाकर टावर की ऊँचाई बढ़ते देखें।", "paramA": 0.28 },
+      { "titleEn": "Extend Horizon to 30 Years", "titleHi": "समय बढ़ाकर 30 साल करें", "descEn": "Trigger the horizon button to feel exponential late-stage compounding.", "descHi": "लंबी अवधि में कंपाउंडिंग की असली ताकत देखें।", "action": "boost" }
+    ],
+    "takeawaysEn": [
+      "Staying invested longer matters far more than timing the exact market bottom.",
+      "Increasing SIP by just 10% every year (Step-Up SIP) accelerates goals dramatically.",
+      "Educational illustration only — mutual fund returns vary with market risk."
+    ],
+    "takeawaysHi": [
+      "सही समय खोजने से ज़्यादा ज़रूरी है लंबे समय तक नियमित निवेशित रहना।",
+      "हर साल SIP में 10% बढ़ोतरी (Step-Up SIP) लक्ष्य को कई साल पहले पूरा करती है।",
+      "यह केवल शिक्षा के लिए है — म्यूचुअल फंड रिटर्न बाज़ार जोखिम के अधीन हैं।"
+    ],
+    "quiz": {
+      "questionEn": "In a 25–30 year SIP at 12% CAGR, which factor typically creates the LARGEST share of the final wealth?",
+      "questionHi": "25–30 साल की SIP में अंतिम राशि का सबसे बड़ा हिस्सा किस चीज़ से बनता है?",
+      "optionsEn": ["Compounding gains (time in market)", "Only bank locker fees", "Spending more monthly", "Printing cash"],
+      "optionsHi": ["कंपाउंडिंग मुनाफ़ा (लंबा समय)", "बैंक लॉकर चार्ज", "ज़्यादा खर्च करना", "कोई नहीं"],
+      "correctIndex": 0,
+      "explainEn": "Over long horizons, returns earned on past returns vastly exceed your total principal deposits.",
+      "explainHi": "लंबी अवधि में पुराने मुनाफ़े पर मिला ब्याज आपके मूल जमा पैसे से कई गुना ज़्यादा हो जाता है।"
+    }
+  },
+  {
+    "slug": "cost-of-waiting-5-years-sip-race",
+    "category": "investing",
+    "modelType": "sip_race",
+    "modelConfig": { "primaryColor": "#10b981", "accentColor": "#f59e0b" },
+    "publishedAt": "2026-12-25",
+    "readMinutes": 5,
+    "titleEn": "Start Today vs Wait 5 Years: The Massive Hidden Cost of Delay",
+    "titleHi": "आज शुरू करें या 5 साल बाद? इंतज़ार की करोड़ों की कीमत",
+    "subtitleEn": "Waiting just 5 years to begin investing cuts your final wealth nearly in HALF — see it side-by-side in 3D.",
+    "subtitleHi": "सिर्फ़ 5 साल देरी से SIP शुरू करने पर आपका अंतिम पैसा लगभग आधा रह जाता है — 3D तुलना देखें।",
+    "excerptEn": "Compare Early Starter vs Late Starter towers side by side and discover why even a small SIP today beats a giant SIP tomorrow.",
+    "excerptHi": "जल्दी शुरुआत और देरी की 3D रेस देखकर जानें कि आज की छोटी SIP कल की बड़ी SIP से क्यों जीतती है।",
+    "analogyEn": "Two friends climb the same staircase. One walks calmly starting at age 23; the other waits until 28 and sprints twice as hard — yet still finishes far below the early starter!",
+    "analogyHi": "दो दोस्त एक ही पहाड़ चढ़ते हैं। एक 23 की उम्र में आराम से चलता है, दूसरा 28 पर दोगुनी तेज़ी से दौड़ता है — फिर भी पहला दोस्त मीलों आगे रहता है!",
+    "sections": [
+      {
+        "headingEn": "1. The Final 5 Years Are Worth More Than the First 15",
+        "headingHi": "1. आखिरी 5 साल पहले 15 सालों से ज़्यादा कीमती",
+        "bodyEn": "When you delay by 5 years, you don't lose your smallest starting years — you chop off the MASSIVE peak compounding years at the very end! Use the 'Change Delay Penalty' button above to switch between 3, 5, and 10 year delays.",
+        "bodyHi": "5 साल की देरी से आपके शुरुआती छोटे साल नहीं कटते — बल्कि आखिरी के सबसे बड़े करोड़पति बनाने वाले साल कट जाते हैं! ऊपर बटन से 3, 5 और 10 साल की देरी तुलना करें।"
+      }
+    ],
+    "steps": [
+      { "titleEn": "Compare 10-Year Delay Shock", "titleHi": "10 साल देरी का झटका देखें", "descEn": "Click to inspect how drastically the golden tower collapses.", "descHi": "देरी बढ़ने पर सुनहरा टावर कितना छोटा होता है देखें।", "action": "delay" }
+    ],
+    "takeawaysEn": [
+      "Starting small today beats waiting for a 'higher salary' five years from now.",
+      "Every delayed year forfeits peak compounding growth at the end of your horizon."
+    ],
+    "takeawaysHi": [
+      "'बड़ी सैलरी' का इंतज़ार करने से बेहतर है आज ही छोटी रकम से शुरुआत करना।",
+      "हर साल की देरी आखिर के सबसे बड़े कंपाउंडिंग सालों को कम करती है।"
+    ],
+    "quiz": {
+      "questionEn": "When you delay starting a 25-year SIP by 5 years, which part of compounding do you actually lose?",
+      "questionHi": "5 साल देरी से निवेश शुरू करने पर आप कंपाउंडिंग का कौन सा हिस्सा खो देते हैं?",
+      "optionsEn": ["The largest peak compounding years at the end", "Zero rupees", "Only bank SMS alerts", "Nothing if interest is 12%"],
+      "optionsHi": ["आखिर के सबसे बड़े मुनाफ़े वाले साल", "शून्य रुपये", "सिर्फ़ बैंक SMS", "कुछ नहीं"],
+      "correctIndex": 0,
+      "explainEn": "Because compounding is exponential, cutting 5 years removes the tallest growth period at the end.",
+      "explainHi": "चूँकि बढ़त तेज़ी से ऊपर जाती है, इसलिए 5 साल घटने से सबसे बड़ा अंत वाला उछाल खत्म हो जाता है।"
+    }
+  },
+  {
+    "slug": "inflation-erosion-1-lakh-reality-3d",
+    "category": "money_smart",
+    "modelType": "inflation",
+    "modelConfig": { "primaryColor": "#10b981", "accentColor": "#fb7185" },
+    "publishedAt": "2026-12-25",
+    "readMinutes": 5,
+    "titleEn": "Inflation Reality Check: Why Idle ₹1 Lakh Silently Shrinks",
+    "titleHi": "महंगाई का सच: बैंक में पड़ा ₹1 लाख चुपचाप क्यों घट जाता है?",
+    "subtitleEn": "At 7% inflation, cash sitting in a savings account loses over HALF its buying power in just 10 years.",
+    "subtitleHi": "7% महंगाई पर सेविंग खाते में रखा पैसा सिर्फ़ 10 साल में अपनी आधी खरीद शक्ति खो देता है।",
+    "excerptEn": "Watch pink idle-cash bars melt while invested emerald bars outpace inflation across a 10–25 year 3D timeline.",
+    "excerptHi": "3D चार्ट में देखिए कि कैसे खाली कैश धीरे-धीरे पिघलता है जबकि स्मार्ट निवेश महंगाई को मात देता है।",
+    "analogyEn": "Inflation is an invisible ice cube leak. The ₹100 note in your wallet still says ₹100 — yet every year it quietly buys fewer samosas, fewer liters of petrol, and less school tuition!",
+    "analogyHi": "महंगाई एक अदृश्य छेद है। आपकी जेब में रखा ₹100 का नोट वैसा ही दिखता है, लेकिन हर साल उससे कम सामान आता है!",
+    "sections": [
+      {
+        "headingEn": "1. The Rule of 72 for Inflation",
+        "headingHi": "1. महंगाई के लिए 72 का नियम",
+        "bodyEn": "Divide 72 by the inflation rate: at 7% inflation (education/healthcare often hits 8–10% in India), prices double roughly every 10.2 years. Hit 'Switch Inflation %' above to test 5%, 7%, and 10% shocks live!",
+        "bodyHi": "72 को महंगाई दर से भाग दें: 7% पर चीज़ों के दाम ~10 साल में दोगुने हो जाते हैं! ऊपर बटन दबाकर 5%, 7% और 10% महंगाई का असर देखें।"
+      }
+    ],
+    "steps": [
+      { "titleEn": "Trigger 10% Inflation Shock", "titleHi": "10% महंगाई झटका देखें", "descEn": "Simulate healthcare/education inflation erasing idle cash fast.", "descHi": "तेज़ महंगाई से कैश को पिघलते देखें।", "action": "shock" }
+    ],
+    "takeawaysEn": [
+      "Savings accounts protect liquidity (emergency fund), NOT long-term wealth.",
+      "Long-term goals must aim to beat inflation AFTER taxes."
+    ],
+    "takeawaysHi": [
+      "सेविंग खाता सिर्फ़ इमरजेंसी फ़ंड के लिए है, लंबी अमीरी के लिए नहीं।",
+      "लंबे लक्ष्यों के लिए टैक्स के बाद महंगाई से ज़्यादा रिटर्न ज़रूरी है।"
+    ],
+    "quiz": {
+      "questionEn": "Using the Rule of 72, roughly how many years do prices take to double at 7% inflation?",
+      "questionHi": "72 के नियम से 7% महंगाई पर कीमतें लगभग कितने साल में दोगुनी हो जाती हैं?",
+      "optionsEn": ["~10 years", "~3 years", "~50 years", "Never"],
+      "optionsHi": ["~10 साल", "~3 साल", "~50 साल", "कभी नहीं"],
+      "correctIndex": 0,
+      "explainEn": "72 ÷ 7 ≈ 10.3 years.",
+      "explainHi": "72 ÷ 7 ≈ 10.3 साल।"
+    }
+  },
+  {
+    "slug": "smart-indian-asset-allocation-3d",
+    "category": "investing",
+    "modelType": "portfolio",
+    "modelConfig": { "primaryColor": "#10b981", "accentColor": "#f59e0b" },
+    "publishedAt": "2026-12-25",
+    "readMinutes": 5,
+    "titleEn": "Asset Allocation Solar System: Balancing Equity, Gold, Debt & Cash",
+    "titleHi": "पोर्टफोलियो सौरमंडल: इक्विटी, गोल्ड, डेट और कैश का सही संतुलन",
+    "subtitleEn": "Never put every rupee in one basket — switch Safe, Balanced, and Aggressive orbits live in 3D.",
+    "subtitleHi": "सारा पैसा एक ही जगह न रखें — 3D मॉडल में सेफ़, बैलेंस्ड और एग्रेसिव संतुलन लाइव देखें।",
+    "excerptEn": "Learn why asset allocation explains more of your portfolio stability than picking a single hot stock tip.",
+    "excerptHi": "समझें कि सही एसेट एलोकेशन किसी एक हॉट स्टॉक टिप से कहीं ज़्यादा सुरक्षित व फायदेमंद क्यों है।",
+    "analogyEn": "A winning cricket team needs hitters (Equity), steady anchors (Debt/FD), an all-rounder hedge (Gold), and a solid wicketkeeper (Emergency Cash). Only having 11 slogger batters loses matches!",
+    "analogyHi": "जीतती क्रिकेट टीम में तेज़ बल्लेबाज़ (इक्विटी), भरोसेमंद खिलाड़ी (डेट), ऑलराउंडर (गोल्ड) और विकेटकीपर (इमरजेंसी कैश) सब ज़रूरी हैं।",
+    "sections": [
+      {
+        "headingEn": "1. Four Orbits Working Together",
+        "headingHi": "1. चार ग्रहों की सुरक्षा टीम",
+        "bodyEn": "When stock markets fall temporarily, Gold and Debt cushion your net worth — letting you sleep peacefully AND rebalance into quality equity at lower prices! Click 'Switch Risk Profile' to see orbit sizes adapt.",
+        "bodyHi": "जब शेयर बाज़ार गिरता है तब गोल्ड और डेट आपके पैसे को सहारा देते हैं। ऊपर 'जोखिम प्रोफ़ाइल बदलें' दबाकर ग्रहों का आकार बदलते देखें।"
+      }
+    ],
+    "steps": [
+      { "titleEn": "Toggle Aggressive vs Safe Mix", "titleHi": "सेफ़ बनाम एग्रेसिव प्रोफ़ाइल", "descEn": "Watch Equity expand while Debt stabilizes the outer rings.", "descHi": "इक्विटी और डेट के बदलते अनुपात को देखें।", "action": "profile" }
+    ],
+    "takeawaysEn": [
+      "Always build a 6-month Emergency Cash fund BEFORE aggressive investing.",
+      "Annual rebalancing keeps risk aligned with your age and goals."
+    ],
+    "takeawaysHi": [
+      "निवेश से पहले हमेशा 6 महीने का इमरजेंसी फ़ंड अलग रखें।",
+      "साल में एक बार पोर्टफोलियो रीबैलेंस करने से जोखिम नियंत्रण में रहता है।"
+    ],
+    "quiz": {
+      "questionEn": "What should you typically build FIRST before investing aggressively in equity funds?",
+      "questionHi": "इक्विटी में बड़ा निवेश करने से पहले सबसे ज़रूरी क्या बनाना चाहिए?",
+      "optionsEn": ["A 6-month emergency fund", "Lottery tickets", "High-interest credit card debt", "Nothing"],
+      "optionsHi": ["6 महीने का इमरजेंसी फ़ंड", "लॉटरी टिकट", "क्रेडिट कार्ड कर्ज़", "कुछ नहीं"],
+      "correctIndex": 0,
+      "explainEn": "An emergency fund stops you from selling long-term investments during a temporary market crash.",
+      "explainHi": "इमरजेंसी फ़ंड आपको मुश्किल वक्त में घाटे पर निवेश बेचने से बचाता है।"
+    }
+  },
+  {
+    "slug": "ai-automation-income-blueprint-2026",
+    "category": "ai_income",
+    "modelType": "ai_funnel",
+    "modelConfig": { "primaryColor": "#38bdf8", "accentColor": "#f59e0b" },
+    "publishedAt": "2026-12-25",
+    "readMinutes": 6,
+    "titleEn": "AI Automation Income Blueprint (2026): Build Systems, Not Just Content",
+    "titleHi": "AI ऑटोमेशन इनकम ब्लूप्रिंट (2026): सिर्फ़ मेहनत नहीं, सिस्टम बनाएँ",
+    "subtitleEn": "How solo Indian creators combine SEO + AI Workflows (n8n/Make) + AdSense + Sponsors into scalable digital assets.",
+    "subtitleHi": "कैसे अकेले क्रिएटर SEO, AI वर्कफ़्लो (n8n/Make), Ads और स्पॉन्सरशिप से बढ़ता हुआ डिजिटल बिज़नेस बना रहे हैं।",
+    "excerptEn": "Step inside a live 3D traffic-to-revenue funnel and see how AI leverage multiplies traffic and monetization efficiency.",
+    "excerptHi": "3D ट्रैफ़िक-टू-इनकम फ़नल देखकर समझें कि AI ऑटोमेशन एक छोटे ब्लॉग को बड़ी मीडिया संपत्ति कैसे बनाता है।",
+    "analogyEn": "Trading hours for wages is like carrying buckets of water from the river. Building an AI-assisted SEO + automation pipeline is laying a permanent pipe that delivers water even while you sleep!",
+    "analogyHi": "सिर्फ़ घंटे बेचकर कमाई करना बाल्टी से पानी ढोने जैसा है। AI + SEO ऑटोमेशन एक पाइपलाइन बिछाने जैसा है जो सोते हुए भी काम करती है!",
+    "sections": [
+      {
+        "headingEn": "1. The 4-Layer Solo Media Stack",
+        "headingHi": "1. सोलो डिजिटल बिज़नेस की 4 परतें",
+        "bodyEn": "Top ring: high-intent search topics (like personal finance, SIPs & AI tutorials). Second ring: automated AI research/publishing pipelines. Third ring: loyal readers & WhatsApp shares. Bottom ring: monetized via High-RPM AdSense, UPI/Razorpay products, and brand sponsors!",
+        "bodyHi": "पहली परत: ज़रूरत वाले SEO विषय। दूसरी परत: AI ऑटोमेटेड कंटेंट सिस्टम। तीसरी परत: पाठक और शेयर। चौथी परत: AdSense, UPI/डिजिटल प्रोडक्ट और ब्रांड स्पॉन्सर!"
+      }
+    ],
+    "steps": [
+      { "titleEn": "Multiply AI Leverage (2x/3x)", "titleHi": "AI ऑटोमेशन 2x/3x करें", "descEn": "Watch golden revenue particles accelerate through the funnel.", "descHi": "कमाई के कण तेज़ी से नीचे आते हुए देखें।", "action": "automate" }
+    ],
+    "takeawaysEn": [
+      "Tools like n8n, Make.com, Cursor, and GitHub Actions slash manual busywork.",
+      "High-trust bilingual niches (Hindi + English) attract loyal Indian + global RPM."
+    ],
+    "takeawaysHi": [
+      "n8n, Make.com और GitHub Actions जैसे टूल रोज़ का दोहरा काम ऑटोमेट करते हैं।",
+      "हिंदी + इंग्लिश कंटेंट भारत और विदेश दोनों से बेहतरीन पाठक लाता है।"
+    ],
+    "quiz": {
+      "questionEn": "Which monetization combo typically outperforms relying on ads alone for niche blogs?",
+      "questionHi": "सिर्फ़ Ads के बजाय कौन सा कमाई का मेल सबसे मज़बूत होता है?",
+      "optionsEn": ["Ads + Direct Sponsors + Digital Products/Services", "Only waiting for luck", "Zero content", "Popup spam"],
+      "optionsHi": ["Ads + स्पॉन्सरशिप + डिजिटल प्रोडक्ट/सेवाएँ", "सिर्फ़ किस्मत का इंतज़ार", "बिना कंटेंट", "स्पैम पॉपअप"],
+      "correctIndex": 0,
+      "explainEn": "Diversified revenue protects creators from algorithm swings and boosts earnings per visitor.",
+      "explainHi": "एक से ज़्यादा आय के स्रोत बिज़नेस को सुरक्षित और बड़ा बनाते हैं।"
+    }
+  },
+  {
+    "slug": "escape-debt-trap-avalanche-3d",
+    "category": "money_smart",
+    "modelType": "debt",
+    "modelConfig": { "primaryColor": "#fb7185", "accentColor": "#10b981" },
+    "publishedAt": "2026-12-25",
+    "readMinutes": 5,
+    "titleEn": "Escape the Debt Trap: Why Credit Card 36% APR Destroys Wealth",
+    "titleHi": "कर्ज़ के जाल से आज़ादी: 36% क्रेडिट कार्ड ब्याज से कैसे बचें?",
+    "subtitleEn": "No mutual fund safely beats a 36% credit card bill — crush the highest-interest tower first with the Avalanche method.",
+    "subtitleHi": "कोई भी सुरक्षित निवेश 36% क्रेडिट कार्ड ब्याज को नहीं हरा सकता — पहले सबसे महंगे कर्ज़ को खत्म करें।",
+    "excerptEn": "Click Avalanche Attack in 3D to clear high-APR loans in optimal mathematical order and redirect EMIs into SIP wealth.",
+    "excerptHi": "3D मॉडल में 'Avalanche Attack' दबाकर जानें कि किस क्रम में कर्ज़ चुकाने से लाखों रुपये ब्याज बचता है।",
+    "analogyEn": "Investing while carrying 36% credit card debt is like pouring water into a bucket with a massive fire-hose hole at the bottom. Patch the biggest leak FIRST!",
+    "analogyHi": "36% क्रेडिट कार्ड कर्ज़ रखते हुए निवेश करना छेद वाली बाल्टी में पानी भरने जैसा है। पहले सबसे बड़ा छेद बंद करें!",
+    "sections": [
+      {
+        "headingEn": "1. Avalanche Order Saves Maximum Rupees",
+        "headingHi": "1. एवलैंच क्रम से सबसे ज़्यादा बचत",
+        "bodyEn": "Pay minimums on every loan to protect your credit score, then throw EVERY extra rupee at the highest-interest tower (Credit Card ~36%). Once dead, roll that payment into Personal Loan (14%) and continue downward!",
+        "bodyHi": "सभी लोन की न्यूनतम EMI समय पर भरें और सारा अतिरिक्त पैसा सबसे ऊँचे ब्याज वाले कर्ज़ (क्रेडिट कार्ड 36%) पर लगाएँ। उसके खत्म होते ही अगले पर टूट पड़ें!"
+      }
+    ],
+    "steps": [
+      { "titleEn": "Crush the 36% Card First", "titleHi": "पहले 36% कार्ड खत्म करें", "descEn": "Run Avalanche Attack phase by phase.", "descHi": "चरण दर चरण कर्ज़ गिरते हुए देखें।", "action": "attack" }
+    ],
+    "takeawaysEn": [
+      "Clearing 36% debt equals a guaranteed risk-free 36% return!",
+      "Never pay only the 'Minimum Amount Due' on credit cards."
+    ],
+    "takeawaysHi": [
+      "36% कर्ज़ चुकाना बिना किसी जोखिम के पक्का 36% रिटर्न कमाने जैसा है!",
+      "क्रेडिट कार्ड पर कभी केवल 'Minimum Due' भरकर न छोड़ें।"
+    ],
+    "quiz": {
+      "questionEn": "In the Debt Avalanche method, which loan do you attack aggressively FIRST?",
+      "questionHi": "डेट एवलैंच तरीके में सबसे पहले कौन सा कर्ज़ चुकाना चाहिए?",
+      "optionsEn": ["The highest interest-rate loan", "The lowest interest-rate loan", "Randomly pick", "Ignore all loans"],
+      "optionsHi": ["सबसे ऊँची ब्याज दर वाला कर्ज़", "सबसे कम ब्याज दर वाला", "कोई भी रैंडम", "किसी को न चुकाएँ"],
+      "correctIndex": 0,
+      "explainEn": "Eliminating the highest APR loan first minimizes total interest paid mathematically.",
+      "explainHi": "सबसे ऊँचे ब्याज वाला कर्ज़ पहले चुकाने से कुल ब्याज सबसे कम देना पड़ता है।"
+    }
+  }
+]

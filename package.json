@@ -1,0 +1,23 @@
+{
+  "name": "wealthai-3d",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "generate:seo": "node scripts/generate-seo.mjs",
+    "build": "node scripts/generate-seo.mjs && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4174",
+    "publish:daily": "node scripts/publish-daily-post.mjs"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.176.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.4.1",
+    "vite": "^6.3.5"
+  }
+}

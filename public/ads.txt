@@ -1,0 +1,3 @@
+# WealthAI 3D ads.txt
+# After Google AdSense approval, uncomment and add your real Publisher ID:
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
