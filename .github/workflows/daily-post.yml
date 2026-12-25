@@ -25,20 +25,25 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - name: Publish daily guide & regenerate SEO
+      - name: Publish daily guide, regenerate SEO & post to X
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
         run: |
           node scripts/publish-daily-post.mjs
           node scripts/generate-seo.mjs
+          node scripts/post-to-x.mjs
       - name: Commit & push
         id: commit
         run: |
           if [ -n "$(git status --porcelain src/data/ public/)" ]; then
             git config user.name "WealthAI Auto-Publisher"
             git config user.email "github-actions[bot]@users.noreply.github.com"
-            git add src/data/posts.json src/data/upcoming_queue.json public/sitemap.xml public/feed.xml public/robots.txt
-            git commit -m "chore: auto-publish daily 3D finance/AI guide + SEO ($(date -u +%Y-%m-%d))"
+            git add src/data/posts.json src/data/upcoming_queue.json public/sitemap.xml public/feed.xml public/robots.txt public/social/
+            git commit -m "chore: auto-publish daily 3D finance/AI guide + SEO + X ($(date -u +%Y-%m-%d))"
             git push
             echo "changed=true" >> "$GITHUB_OUTPUT"
           else
