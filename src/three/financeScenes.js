@@ -75,7 +75,7 @@ function buildCompound(scene, config) {
   }
 
   const label = createLabel('Compound Peak', '#f59e0b');
-  label.position.set(3.2, 3.0, 0);
+  label.position.set(2.35, 2.35, 0);
   root.add(label);
 
   let boost = 0;
