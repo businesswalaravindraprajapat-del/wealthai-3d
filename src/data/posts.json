@@ -1,9 +1,73 @@
 [
   {
+    "slug": "n8n-vs-make-vs-zapier-india-2026",
+    "category": "ai_income",
+    "modelType": "ai_funnel",
+    "modelConfig": {
+      "primaryColor": "#38bdf8",
+      "accentColor": "#10b981"
+    },
+    "readMinutes": 5,
+    "titleEn": "n8n vs Make vs Zapier: Best AI Automation Tool in India (2026)",
+    "titleHi": "n8n बनाम Make बनाम Zapier: भारत के लिए बेस्ट AI ऑटोमेशन टूल",
+    "subtitleEn": "Save hours every week by picking the right no-code workflow engine for freelancing and SMBs.",
+    "subtitleHi": "सही ऑटोमेशन टूल चुनकर हर हफ़्ते घंटों का काम बचाएँ और फ्रीलांसिंग से कमाएँ।",
+    "excerptEn": "Clear cost, free-tier, and self-hosting breakdown tailored to Indian creators and agencies.",
+    "excerptHi": "भारतीय क्रिएटर्स और बिज़नेस के लिए सटीक खर्च और फ़ीचर तुलना।",
+    "analogyEn": "Zapier is a luxury taxi (easy but pricey at scale). Make.com is a slick scooter. Self-hosted n8n is owning your own car with almost unlimited free rides!",
+    "analogyHi": "Zapier महंगी टैक्सी जैसा है, Make किफ़ायती स्कूटर जैसा, और n8n अपनी खुद की कार जैसा जो लगभग अनलिमिटेड चलती है!",
+    "sections": [
+      {
+        "headingEn": "1. Why Freelancers Love n8n in 2026",
+        "headingHi": "1. 2026 में n8n क्यों छा रहा है?",
+        "bodyEn": "Indian freelancers build WhatsApp lead responders, automated invoices, and AI research bots without paying per-task fees.",
+        "bodyHi": "भारतीय फ्रीलांसर बिना ज़्यादा शुल्क दिए WhatsApp लीड बॉट और कंटेंट पाइपलाइन बना रहे हैं।"
+      }
+    ],
+    "steps": [
+      {
+        "titleEn": "Boost Automation Flow",
+        "titleHi": "ऑटोमेशन बढ़ाएँ",
+        "descEn": "Compare scaling efficiency visually.",
+        "descHi": "स्केल बढ़ने का असर देखें।",
+        "action": "automate"
+      }
+    ],
+    "takeawaysEn": [
+      "Start on Make.com free tier to learn fast; migrate big flows to n8n."
+    ],
+    "takeawaysHi": [
+      "शुरुआत Make.com से करें और बड़े कामों के लिए n8n चुनें।"
+    ],
+    "quiz": {
+      "questionEn": "Which automation tool is open-source and self-hostable?",
+      "questionHi": "कौन सा टूल ओपन-सोर्स और सेल्फ़-होस्ट करने योग्य है?",
+      "optionsEn": [
+        "n8n",
+        "Notepad",
+        "Calculator",
+        "Paint"
+      ],
+      "optionsHi": [
+        "n8n",
+        "नोटपैड",
+        "कैलकुलेटर",
+        "पेंट"
+      ],
+      "correctIndex": 0,
+      "explainEn": "n8n offers open-source self-hosting with massive flexibility.",
+      "explainHi": "n8n ओपन-सोर्स है और इसे खुद के सर्वर पर चला सकते हैं।"
+    },
+    "publishedAt": "2026-12-26"
+  },
+  {
     "slug": "compound-interest-sip-crorepati-3d",
     "category": "investing",
     "modelType": "compound",
-    "modelConfig": { "primaryColor": "#10b981", "accentColor": "#f59e0b" },
+    "modelConfig": {
+      "primaryColor": "#10b981",
+      "accentColor": "#f59e0b"
+    },
     "publishedAt": "2026-12-25",
     "readMinutes": 6,
     "titleEn": "Compound Interest & SIP: How ₹10,000/Month Builds a 3D Crore Mountain",
@@ -29,8 +93,20 @@
       }
     ],
     "steps": [
-      { "titleEn": "Try ₹15,000 Monthly SIP", "titleHi": "₹15,000 SIP आज़माएँ", "descEn": "Raise your monthly contribution slider and watch the mountain surge.", "descHi": "मासिक SIP बढ़ाकर टावर की ऊँचाई बढ़ते देखें।", "paramA": 0.28 },
-      { "titleEn": "Extend Horizon to 30 Years", "titleHi": "समय बढ़ाकर 30 साल करें", "descEn": "Trigger the horizon button to feel exponential late-stage compounding.", "descHi": "लंबी अवधि में कंपाउंडिंग की असली ताकत देखें।", "action": "boost" }
+      {
+        "titleEn": "Try ₹15,000 Monthly SIP",
+        "titleHi": "₹15,000 SIP आज़माएँ",
+        "descEn": "Raise your monthly contribution slider and watch the mountain surge.",
+        "descHi": "मासिक SIP बढ़ाकर टावर की ऊँचाई बढ़ते देखें।",
+        "paramA": 0.28
+      },
+      {
+        "titleEn": "Extend Horizon to 30 Years",
+        "titleHi": "समय बढ़ाकर 30 साल करें",
+        "descEn": "Trigger the horizon button to feel exponential late-stage compounding.",
+        "descHi": "लंबी अवधि में कंपाउंडिंग की असली ताकत देखें।",
+        "action": "boost"
+      }
     ],
     "takeawaysEn": [
       "Staying invested longer matters far more than timing the exact market bottom.",
@@ -45,8 +121,18 @@
     "quiz": {
       "questionEn": "In a 25–30 year SIP at 12% CAGR, which factor typically creates the LARGEST share of the final wealth?",
       "questionHi": "25–30 साल की SIP में अंतिम राशि का सबसे बड़ा हिस्सा किस चीज़ से बनता है?",
-      "optionsEn": ["Compounding gains (time in market)", "Only bank locker fees", "Spending more monthly", "Printing cash"],
-      "optionsHi": ["कंपाउंडिंग मुनाफ़ा (लंबा समय)", "बैंक लॉकर चार्ज", "ज़्यादा खर्च करना", "कोई नहीं"],
+      "optionsEn": [
+        "Compounding gains (time in market)",
+        "Only bank locker fees",
+        "Spending more monthly",
+        "Printing cash"
+      ],
+      "optionsHi": [
+        "कंपाउंडिंग मुनाफ़ा (लंबा समय)",
+        "बैंक लॉकर चार्ज",
+        "ज़्यादा खर्च करना",
+        "कोई नहीं"
+      ],
       "correctIndex": 0,
       "explainEn": "Over long horizons, returns earned on past returns vastly exceed your total principal deposits.",
       "explainHi": "लंबी अवधि में पुराने मुनाफ़े पर मिला ब्याज आपके मूल जमा पैसे से कई गुना ज़्यादा हो जाता है।"
@@ -56,7 +142,10 @@
     "slug": "cost-of-waiting-5-years-sip-race",
     "category": "investing",
     "modelType": "sip_race",
-    "modelConfig": { "primaryColor": "#10b981", "accentColor": "#f59e0b" },
+    "modelConfig": {
+      "primaryColor": "#10b981",
+      "accentColor": "#f59e0b"
+    },
     "publishedAt": "2026-12-25",
     "readMinutes": 5,
     "titleEn": "Start Today vs Wait 5 Years: The Massive Hidden Cost of Delay",
@@ -76,7 +165,13 @@
       }
     ],
     "steps": [
-      { "titleEn": "Compare 10-Year Delay Shock", "titleHi": "10 साल देरी का झटका देखें", "descEn": "Click to inspect how drastically the golden tower collapses.", "descHi": "देरी बढ़ने पर सुनहरा टावर कितना छोटा होता है देखें।", "action": "delay" }
+      {
+        "titleEn": "Compare 10-Year Delay Shock",
+        "titleHi": "10 साल देरी का झटका देखें",
+        "descEn": "Click to inspect how drastically the golden tower collapses.",
+        "descHi": "देरी बढ़ने पर सुनहरा टावर कितना छोटा होता है देखें।",
+        "action": "delay"
+      }
     ],
     "takeawaysEn": [
       "Starting small today beats waiting for a 'higher salary' five years from now.",
@@ -89,8 +184,18 @@
     "quiz": {
       "questionEn": "When you delay starting a 25-year SIP by 5 years, which part of compounding do you actually lose?",
       "questionHi": "5 साल देरी से निवेश शुरू करने पर आप कंपाउंडिंग का कौन सा हिस्सा खो देते हैं?",
-      "optionsEn": ["The largest peak compounding years at the end", "Zero rupees", "Only bank SMS alerts", "Nothing if interest is 12%"],
-      "optionsHi": ["आखिर के सबसे बड़े मुनाफ़े वाले साल", "शून्य रुपये", "सिर्फ़ बैंक SMS", "कुछ नहीं"],
+      "optionsEn": [
+        "The largest peak compounding years at the end",
+        "Zero rupees",
+        "Only bank SMS alerts",
+        "Nothing if interest is 12%"
+      ],
+      "optionsHi": [
+        "आखिर के सबसे बड़े मुनाफ़े वाले साल",
+        "शून्य रुपये",
+        "सिर्फ़ बैंक SMS",
+        "कुछ नहीं"
+      ],
       "correctIndex": 0,
       "explainEn": "Because compounding is exponential, cutting 5 years removes the tallest growth period at the end.",
       "explainHi": "चूँकि बढ़त तेज़ी से ऊपर जाती है, इसलिए 5 साल घटने से सबसे बड़ा अंत वाला उछाल खत्म हो जाता है।"
@@ -100,7 +205,10 @@
     "slug": "inflation-erosion-1-lakh-reality-3d",
     "category": "money_smart",
     "modelType": "inflation",
-    "modelConfig": { "primaryColor": "#10b981", "accentColor": "#fb7185" },
+    "modelConfig": {
+      "primaryColor": "#10b981",
+      "accentColor": "#fb7185"
+    },
     "publishedAt": "2026-12-25",
     "readMinutes": 5,
     "titleEn": "Inflation Reality Check: Why Idle ₹1 Lakh Silently Shrinks",
@@ -120,7 +228,13 @@
       }
     ],
     "steps": [
-      { "titleEn": "Trigger 10% Inflation Shock", "titleHi": "10% महंगाई झटका देखें", "descEn": "Simulate healthcare/education inflation erasing idle cash fast.", "descHi": "तेज़ महंगाई से कैश को पिघलते देखें।", "action": "shock" }
+      {
+        "titleEn": "Trigger 10% Inflation Shock",
+        "titleHi": "10% महंगाई झटका देखें",
+        "descEn": "Simulate healthcare/education inflation erasing idle cash fast.",
+        "descHi": "तेज़ महंगाई से कैश को पिघलते देखें।",
+        "action": "shock"
+      }
     ],
     "takeawaysEn": [
       "Savings accounts protect liquidity (emergency fund), NOT long-term wealth.",
@@ -133,8 +247,18 @@
     "quiz": {
       "questionEn": "Using the Rule of 72, roughly how many years do prices take to double at 7% inflation?",
       "questionHi": "72 के नियम से 7% महंगाई पर कीमतें लगभग कितने साल में दोगुनी हो जाती हैं?",
-      "optionsEn": ["~10 years", "~3 years", "~50 years", "Never"],
-      "optionsHi": ["~10 साल", "~3 साल", "~50 साल", "कभी नहीं"],
+      "optionsEn": [
+        "~10 years",
+        "~3 years",
+        "~50 years",
+        "Never"
+      ],
+      "optionsHi": [
+        "~10 साल",
+        "~3 साल",
+        "~50 साल",
+        "कभी नहीं"
+      ],
       "correctIndex": 0,
       "explainEn": "72 ÷ 7 ≈ 10.3 years.",
       "explainHi": "72 ÷ 7 ≈ 10.3 साल।"
@@ -144,7 +268,10 @@
     "slug": "smart-indian-asset-allocation-3d",
     "category": "investing",
     "modelType": "portfolio",
-    "modelConfig": { "primaryColor": "#10b981", "accentColor": "#f59e0b" },
+    "modelConfig": {
+      "primaryColor": "#10b981",
+      "accentColor": "#f59e0b"
+    },
     "publishedAt": "2026-12-25",
     "readMinutes": 5,
     "titleEn": "Asset Allocation Solar System: Balancing Equity, Gold, Debt & Cash",
@@ -164,7 +291,13 @@
       }
     ],
     "steps": [
-      { "titleEn": "Toggle Aggressive vs Safe Mix", "titleHi": "सेफ़ बनाम एग्रेसिव प्रोफ़ाइल", "descEn": "Watch Equity expand while Debt stabilizes the outer rings.", "descHi": "इक्विटी और डेट के बदलते अनुपात को देखें।", "action": "profile" }
+      {
+        "titleEn": "Toggle Aggressive vs Safe Mix",
+        "titleHi": "सेफ़ बनाम एग्रेसिव प्रोफ़ाइल",
+        "descEn": "Watch Equity expand while Debt stabilizes the outer rings.",
+        "descHi": "इक्विटी और डेट के बदलते अनुपात को देखें।",
+        "action": "profile"
+      }
     ],
     "takeawaysEn": [
       "Always build a 6-month Emergency Cash fund BEFORE aggressive investing.",
@@ -177,8 +310,18 @@
     "quiz": {
       "questionEn": "What should you typically build FIRST before investing aggressively in equity funds?",
       "questionHi": "इक्विटी में बड़ा निवेश करने से पहले सबसे ज़रूरी क्या बनाना चाहिए?",
-      "optionsEn": ["A 6-month emergency fund", "Lottery tickets", "High-interest credit card debt", "Nothing"],
-      "optionsHi": ["6 महीने का इमरजेंसी फ़ंड", "लॉटरी टिकट", "क्रेडिट कार्ड कर्ज़", "कुछ नहीं"],
+      "optionsEn": [
+        "A 6-month emergency fund",
+        "Lottery tickets",
+        "High-interest credit card debt",
+        "Nothing"
+      ],
+      "optionsHi": [
+        "6 महीने का इमरजेंसी फ़ंड",
+        "लॉटरी टिकट",
+        "क्रेडिट कार्ड कर्ज़",
+        "कुछ नहीं"
+      ],
       "correctIndex": 0,
       "explainEn": "An emergency fund stops you from selling long-term investments during a temporary market crash.",
       "explainHi": "इमरजेंसी फ़ंड आपको मुश्किल वक्त में घाटे पर निवेश बेचने से बचाता है।"
@@ -188,7 +331,10 @@
     "slug": "ai-automation-income-blueprint-2026",
     "category": "ai_income",
     "modelType": "ai_funnel",
-    "modelConfig": { "primaryColor": "#38bdf8", "accentColor": "#f59e0b" },
+    "modelConfig": {
+      "primaryColor": "#38bdf8",
+      "accentColor": "#f59e0b"
+    },
     "publishedAt": "2026-12-25",
     "readMinutes": 6,
     "titleEn": "AI Automation Income Blueprint (2026): Build Systems, Not Just Content",
@@ -208,7 +354,13 @@
       }
     ],
     "steps": [
-      { "titleEn": "Multiply AI Leverage (2x/3x)", "titleHi": "AI ऑटोमेशन 2x/3x करें", "descEn": "Watch golden revenue particles accelerate through the funnel.", "descHi": "कमाई के कण तेज़ी से नीचे आते हुए देखें।", "action": "automate" }
+      {
+        "titleEn": "Multiply AI Leverage (2x/3x)",
+        "titleHi": "AI ऑटोमेशन 2x/3x करें",
+        "descEn": "Watch golden revenue particles accelerate through the funnel.",
+        "descHi": "कमाई के कण तेज़ी से नीचे आते हुए देखें।",
+        "action": "automate"
+      }
     ],
     "takeawaysEn": [
       "Tools like n8n, Make.com, Cursor, and GitHub Actions slash manual busywork.",
@@ -221,8 +373,18 @@
     "quiz": {
       "questionEn": "Which monetization combo typically outperforms relying on ads alone for niche blogs?",
       "questionHi": "सिर्फ़ Ads के बजाय कौन सा कमाई का मेल सबसे मज़बूत होता है?",
-      "optionsEn": ["Ads + Direct Sponsors + Digital Products/Services", "Only waiting for luck", "Zero content", "Popup spam"],
-      "optionsHi": ["Ads + स्पॉन्सरशिप + डिजिटल प्रोडक्ट/सेवाएँ", "सिर्फ़ किस्मत का इंतज़ार", "बिना कंटेंट", "स्पैम पॉपअप"],
+      "optionsEn": [
+        "Ads + Direct Sponsors + Digital Products/Services",
+        "Only waiting for luck",
+        "Zero content",
+        "Popup spam"
+      ],
+      "optionsHi": [
+        "Ads + स्पॉन्सरशिप + डिजिटल प्रोडक्ट/सेवाएँ",
+        "सिर्फ़ किस्मत का इंतज़ार",
+        "बिना कंटेंट",
+        "स्पैम पॉपअप"
+      ],
       "correctIndex": 0,
       "explainEn": "Diversified revenue protects creators from algorithm swings and boosts earnings per visitor.",
       "explainHi": "एक से ज़्यादा आय के स्रोत बिज़नेस को सुरक्षित और बड़ा बनाते हैं।"
@@ -232,7 +394,10 @@
     "slug": "escape-debt-trap-avalanche-3d",
     "category": "money_smart",
     "modelType": "debt",
-    "modelConfig": { "primaryColor": "#fb7185", "accentColor": "#10b981" },
+    "modelConfig": {
+      "primaryColor": "#fb7185",
+      "accentColor": "#10b981"
+    },
     "publishedAt": "2026-12-25",
     "readMinutes": 5,
     "titleEn": "Escape the Debt Trap: Why Credit Card 36% APR Destroys Wealth",
@@ -252,7 +417,13 @@
       }
     ],
     "steps": [
-      { "titleEn": "Crush the 36% Card First", "titleHi": "पहले 36% कार्ड खत्म करें", "descEn": "Run Avalanche Attack phase by phase.", "descHi": "चरण दर चरण कर्ज़ गिरते हुए देखें।", "action": "attack" }
+      {
+        "titleEn": "Crush the 36% Card First",
+        "titleHi": "पहले 36% कार्ड खत्म करें",
+        "descEn": "Run Avalanche Attack phase by phase.",
+        "descHi": "चरण दर चरण कर्ज़ गिरते हुए देखें।",
+        "action": "attack"
+      }
     ],
     "takeawaysEn": [
       "Clearing 36% debt equals a guaranteed risk-free 36% return!",
@@ -265,8 +436,18 @@
     "quiz": {
       "questionEn": "In the Debt Avalanche method, which loan do you attack aggressively FIRST?",
       "questionHi": "डेट एवलैंच तरीके में सबसे पहले कौन सा कर्ज़ चुकाना चाहिए?",
-      "optionsEn": ["The highest interest-rate loan", "The lowest interest-rate loan", "Randomly pick", "Ignore all loans"],
-      "optionsHi": ["सबसे ऊँची ब्याज दर वाला कर्ज़", "सबसे कम ब्याज दर वाला", "कोई भी रैंडम", "किसी को न चुकाएँ"],
+      "optionsEn": [
+        "The highest interest-rate loan",
+        "The lowest interest-rate loan",
+        "Randomly pick",
+        "Ignore all loans"
+      ],
+      "optionsHi": [
+        "सबसे ऊँची ब्याज दर वाला कर्ज़",
+        "सबसे कम ब्याज दर वाला",
+        "कोई भी रैंडम",
+        "किसी को न चुकाएँ"
+      ],
       "correctIndex": 0,
       "explainEn": "Eliminating the highest APR loan first minimizes total interest paid mathematically.",
       "explainHi": "सबसे ऊँचे ब्याज वाला कर्ज़ पहले चुकाने से कुल ब्याज सबसे कम देना पड़ता है।"
