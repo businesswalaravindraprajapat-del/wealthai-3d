@@ -1,5 +1,66 @@
 [
   {
+    "slug": "step-up-sip-double-wealth-secret",
+    "category": "investing",
+    "modelType": "compound",
+    "modelConfig": {
+      "primaryColor": "#10b981",
+      "accentColor": "#f59e0b"
+    },
+    "readMinutes": 5,
+    "titleEn": "Step-Up SIP Trick: Add Just 10% Yearly to Reach Goals Years Earlier",
+    "titleHi": "स्टेप-अप SIP ट्रिक: हर साल 10% बढ़ोतरी से दोगुनी रफ़्तार",
+    "subtitleEn": "When your income rises every appraisal, let your SIP grow quietly alongside it.",
+    "subtitleHi": "सैलरी बढ़ने के साथ अपनी SIP भी हर साल 10% बढ़ाएँ और करोड़पति लक्ष्य बहुत जल्दी पाएँ।",
+    "excerptEn": "See how painless annual step-ups turn ordinary salaries into extraordinary long-term freedom.",
+    "excerptHi": "देखिए कैसे छोटी सालाना बढ़ोतरी साधारण सैलरी से बड़ा फंड तैयार करती है।",
+    "analogyEn": "Instead of climbing steeply on day one, raise the ramp gently once a year whenever your salary grows.",
+    "analogyHi": "पहले दिन भारी बोझ उठाने के बजाय सैलरी बढ़ते ही हर साल थोड़ा सा कदम आगे बढ़ाएँ।",
+    "sections": [
+      {
+        "headingEn": "1. Beat Lifestyle Creep Automatically",
+        "headingHi": "1. फालतू खर्च बढ़ने से बचाएँ",
+        "bodyEn": "Automating a 10% yearly step-up ensures future raises build YOUR wealth instead of disappearing into impulse shopping.",
+        "bodyHi": "सालाना ऑटो-इंक्रीज़ आपकी बढ़ी सैलरी को फालतू खर्च की जगह अमीरी में बदलता है।"
+      }
+    ],
+    "steps": [
+      {
+        "titleEn": "Raise Horizon to 30 Years",
+        "titleHi": "30 साल का उछाल देखें",
+        "descEn": "Watch compound towers explode vertically.",
+        "descHi": "लंबी अवधि में बढ़त देखें।",
+        "action": "boost"
+      }
+    ],
+    "takeawaysEn": [
+      "Even a 5–10% annual SIP step-up dramatically lowers retirement time."
+    ],
+    "takeawaysHi": [
+      "हर साल 5–10% बढ़ोतरी रिटायरमेंट का समय काफी घटाती है।"
+    ],
+    "quiz": {
+      "questionEn": "What is a Step-Up SIP?",
+      "questionHi": "स्टेप-अप SIP क्या होती है?",
+      "optionsEn": [
+        "Increasing SIP amount yearly by a fixed %",
+        "Stopping SIP permanently",
+        "Taking a loan",
+        "Buying lottery"
+      ],
+      "optionsHi": [
+        "हर साल SIP रकम तय % से बढ़ाना",
+        "SIP बंद करना",
+        "लोन लेना",
+        "लॉटरी"
+      ],
+      "correctIndex": 0,
+      "explainEn": "Step-Up SIP grows your contribution alongside rising income.",
+      "explainHi": "यह आपकी बढ़ती आय के साथ निवेश को भी बढ़ाती है।"
+    },
+    "publishedAt": "2026-12-27"
+  },
+  {
     "slug": "n8n-vs-make-vs-zapier-india-2026",
     "category": "ai_income",
     "modelType": "ai_funnel",
