@@ -1,5 +1,66 @@
 [
   {
+    "slug": "index-funds-vs-active-mutual-funds",
+    "category": "investing",
+    "modelType": "portfolio",
+    "modelConfig": {
+      "primaryColor": "#10b981",
+      "accentColor": "#38bdf8"
+    },
+    "readMinutes": 5,
+    "titleEn": "Nifty 50 Index Funds vs Active Funds: What Wins Over 15 Years?",
+    "titleHi": "इंडेक्स फंड बनाम एक्टिव म्यूचुअल फंड: 15 साल में कौन जीतता है?",
+    "subtitleEn": "Low expense ratios quietly keep lakhs more inside YOUR pocket over long horizons.",
+    "subtitleHi": "कम खर्च अनुपात (expense ratio) लंबे समय में लाखों रुपये आपकी जेब में बचाता है।",
+    "excerptEn": "Simple Hindi & English comparison of passive simplicity versus active fund manager fees.",
+    "excerptHi": "सिंपल इंडेक्स फंड और एक्टिव फंड की फ़ीस व भरोसे का आसान विश्लेषण।",
+    "analogyEn": "Instead of betting which single runner wins the marathon, owning an index fund means backing India's top 50 businesses together!",
+    "analogyHi": "किसी एक खिलाड़ी पर दांव लगाने के बजाय इंडेक्स फंड में देश की टॉप 50 कंपनियों की पूरी टीम आपके साथ होती है!",
+    "sections": [
+      {
+        "headingEn": "1. Fees Compound Against You",
+        "headingHi": "1. ज़्यादा फ़ीस उल्टा असर डालती है",
+        "bodyEn": "Paying 1.5% extra annual fee over 20 years quietly consumes a huge chunk of compounding profits compared to a 0.1–0.2% index fund.",
+        "bodyHi": "20 सालों में 1.5% ज़्यादा फ़ीस आपके कुल मुनाफ़े का बड़ा हिस्सा काट लेती है।"
+      }
+    ],
+    "steps": [
+      {
+        "titleEn": "Check Balanced Allocation",
+        "titleHi": "संतुलित पोर्टफोलियो देखें",
+        "descEn": "Switch risk profile cleanly.",
+        "descHi": "संतुलन बदलकर देखें।",
+        "action": "profile"
+      }
+    ],
+    "takeawaysEn": [
+      "Direct plans + low expense ratios leave more compounding power with you."
+    ],
+    "takeawaysHi": [
+      "डायरेक्ट प्लान और कम फ़ीस से ज़्यादा रिटर्न आपके पास रहता है।"
+    ],
+    "quiz": {
+      "questionEn": "Why do investors love low-cost Index Funds?",
+      "questionHi": "निवेशक लो-कॉस्ट इंडेक्स फंड क्यों पसंद करते हैं?",
+      "optionsEn": [
+        "Tiny fees + instant diversification",
+        "Guaranteed 500% daily return",
+        "Zero market risk",
+        "No shares inside"
+      ],
+      "optionsHi": [
+        "कम फ़ीस और तुरंत विविधीकरण",
+        "गारंटीड 500% रिटर्न",
+        "शून्य जोखिम",
+        "कोई शेयर नहीं"
+      ],
+      "correctIndex": 0,
+      "explainEn": "Low expense ratios and owning top companies broadly make index funds strong long-term cores.",
+      "explainHi": "कम फ़ीस और टॉप कंपनियों में विविध निवेश इन्हें भरोसेमंद बनाता है।"
+    },
+    "publishedAt": "2026-12-28"
+  },
+  {
     "slug": "step-up-sip-double-wealth-secret",
     "category": "investing",
     "modelType": "compound",
