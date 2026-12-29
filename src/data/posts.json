@@ -1,5 +1,66 @@
 [
   {
+    "slug": "term-insurance-vs-ulip-truth-india",
+    "category": "money_smart",
+    "modelType": "inflation",
+    "modelConfig": {
+      "primaryColor": "#38bdf8",
+      "accentColor": "#fb7185"
+    },
+    "readMinutes": 5,
+    "titleEn": "Term Insurance vs Endowment/ULIP: Don't Mix Protection & Investing",
+    "titleHi": "टर्म इंश्योरेंस बनाम ULIP: सुरक्षा और निवेश को कभी न मिलाएँ",
+    "subtitleEn": "Protect your family with affordable pure term cover and let separate index/SIP funds build real wealth.",
+    "subtitleHi": "सस्ते टर्म कवर से परिवार को सुरक्षित करें और अलग SIP से असली अमीरी बनाएँ।",
+    "excerptEn": "Understand the math that saves Indian families lakhs in commissions and low returns.",
+    "excerptHi": "वह आसान गणित जो भारतीय परिवारों के लाखों रुपये बचाता है।",
+    "analogyEn": "A Swiss Army knife is cute, yet a chef still prefers a real knife and a real screwdriver. Keep Insurance pure and Investing pure!",
+    "analogyHi": "बीमा आपकी सुरक्षा की ढाल है और निवेश आपकी दौलत की गाड़ी — दोनों को अलग रखना हमेशा बेहतर होता है।",
+    "sections": [
+      {
+        "headingEn": "1. Pure Cover Costs Surprisingly Little",
+        "headingHi": "1. शुद्ध सुरक्षा कम खर्च में",
+        "bodyEn": "Separating term life insurance from investments gives vastly larger family protection plus stronger inflation-beating wealth.",
+        "bodyHi": "बीमा और निवेश अलग करने पर ज़्यादा सुरक्षा और बेहतर रिटर्न दोनों मिलते हैं।"
+      }
+    ],
+    "steps": [
+      {
+        "titleEn": "Compare Inflation Power",
+        "titleHi": "महंगाई से तुलना देखें",
+        "descEn": "Low-yield plans often lag real inflation.",
+        "descHi": "कम रिटर्न प्लान महंगाई से पीछे छूट जाते हैं।",
+        "action": "shock"
+      }
+    ],
+    "takeawaysEn": [
+      "Check adequate health + pure term cover early when premiums stay low."
+    ],
+    "takeawaysHi": [
+      "कम उम्र में हेल्थ और टर्म इंश्योरेंस लेने से प्रीमियम काफी सस्ता रहता है।"
+    ],
+    "quiz": {
+      "questionEn": "Why do financial educators suggest keeping insurance separate from investing?",
+      "questionHi": "बीमा और निवेश को अलग रखने की सलाह क्यों दी जाती है?",
+      "optionsEn": [
+        "Better protection + higher compounding efficiency",
+        "More agent fees",
+        "Harder math",
+        "No reason"
+      ],
+      "optionsHi": [
+        "ज़्यादा सुरक्षा और बेहतर कंपाउंडिंग",
+        "अधिक कमीशन",
+        "कठिन गणित",
+        "कोई कारण नहीं"
+      ],
+      "correctIndex": 0,
+      "explainEn": "Term cover offers huge protection cheaply while SIPs pursue growth without heavy policy charges.",
+      "explainHi": "टर्म कवर सस्ती बड़ी सुरक्षा देता है और SIP तेज़ ग्रोथ।"
+    },
+    "publishedAt": "2026-12-29"
+  },
+  {
     "slug": "index-funds-vs-active-mutual-funds",
     "category": "investing",
     "modelType": "portfolio",
