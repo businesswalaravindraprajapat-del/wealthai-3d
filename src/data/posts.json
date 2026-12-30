@@ -1,5 +1,66 @@
 [
   {
+    "slug": "cursor-ai-coding-freelance-guide",
+    "category": "ai_income",
+    "modelType": "ai_funnel",
+    "modelConfig": {
+      "primaryColor": "#a78bfa",
+      "accentColor": "#38bdf8"
+    },
+    "readMinutes": 5,
+    "titleEn": "Vibe Coding & AI Dev Tools: Building Micro-SaaS Websites Fast",
+    "titleHi": "AI कोडिंग टूल्स: बिना बड़ी टीम के वेबसाइट और माइक्रो-SaaS बनाएँ",
+    "subtitleEn": "Solo founders ship interactive web apps, landing pages, and client portals in days instead of months.",
+    "subtitleHi": "अब अकेले फाउंडर महीनों का सॉफ्टवेयर कुछ दिनों में बनाकर क्लाइंट्स को बेच रहे हैं।",
+    "excerptEn": "How combining plain-English prompts with verification builds real paid software income in 2026.",
+    "excerptHi": "सही प्रॉम्प्ट और टेस्टिंग के ज़रिए 2026 में वास्तविक डिजिटल प्रोजेक्ट कमाई।",
+    "analogyEn": "AI coding tools are an exoskeleton suit: you still steer the vision and safety checks, while the suit lifts heavy boilerplate bricks at 10x speed.",
+    "analogyHi": "AI कोडिंग टूल्स एक सुपर-सूट जैसे हैं — दिशा आप तय करते हैं और भारी कोडिंग काम 10 गुना तेज़ी से पूरा होता है!",
+    "sections": [
+      {
+        "headingEn": "1. Sell Outcomes, Not Lines of Code",
+        "headingHi": "1. कोड नहीं, समाधान बेचें",
+        "bodyEn": "Local gyms, clinics, and shops happily pay for clean booking pages, WhatsApp funnels, and calculators.",
+        "bodyHi": "लोकल दुकानें, क्लीनिक और कोचिंग संस्थान साफ वेबसाइट और ऑटोमेटेड लीड सिस्टम के लिए खुशी से भुगतान करते हैं।"
+      }
+    ],
+    "steps": [
+      {
+        "titleEn": "Scale Delivery Funnel",
+        "titleHi": "डिलीवरी स्केल बढ़ाएँ",
+        "descEn": "See output multiply with reusable templates.",
+        "descHi": "टेम्पलेट्स से काम कई गुना तेज़ देखें।",
+        "action": "automate"
+      }
+    ],
+    "takeawaysEn": [
+      "Always test, verify security, and ship crisp mobile-first UI for clients."
+    ],
+    "takeawaysHi": [
+      "हमेशा मोबाइल फ्रेंडली UI बनाएँ और डिलीवरी से पहले टेस्ट ज़रूर करें।"
+    ],
+    "quiz": {
+      "questionEn": "What do small business clients actually pay most happily for?",
+      "questionHi": "छोटे बिज़नेस क्लाइंट किस चीज़ के लिए सबसे ज़्यादा भुगतान करते हैं?",
+      "optionsEn": [
+        "More leads, saved time & clear results",
+        "Raw blank files",
+        "Complex jargon",
+        "Broken links"
+      ],
+      "optionsHi": [
+        "नए ग्राहक, समय की बचत और साफ़ नतीजे",
+        "खाली फ़ाइलें",
+        "कठिन शब्द",
+        "टूटे लिंक"
+      ],
+      "correctIndex": 0,
+      "explainEn": "Clients gladly pay for business outcomes like leads and automation.",
+      "explainHi": "क्लाइंट हमेशा काम के नतीजे और समय बचत के लिए पैसे देते हैं।"
+    },
+    "publishedAt": "2026-12-30"
+  },
+  {
     "slug": "term-insurance-vs-ulip-truth-india",
     "category": "money_smart",
     "modelType": "inflation",
